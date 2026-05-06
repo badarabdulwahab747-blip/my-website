@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Copy Entire Page</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+    }
+    #content {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 10px;
+    }
+    button {
+      padding: 10px 15px;
+      cursor: pointer;
+      background: #007acc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="content">
+<h2 class="logo"> ABDUL WAHAB</h2>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+<div class="text">
+<h1>Hi, I'm <span>Abdul Wahab</span></h1>
+<h3>Student | Web Designer</h3>
+<p>I create modern and premium websites using HTML CSS JavaScript.</p>
+</div>
+
+<div class="image">
+</div>
+</section>
+
+<!-- About -->
+<section class="about">
+<h2>About Me</h2>
+<p>I am Abdul Wahab from Pakistan. I am passionate about web development and premium website design.</p>
+</section>
+
+<!-- Skills -->
+<section class="skills">
+<h2>My Skills</h2>
+<div class="cards">
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">Responsive Design</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+<h2>Contact Me</h2>
+<p>Email: abdulwahab747@gmail.com</p>
+<p>Phone: 03703696526</p>
+</section>
+
+<footer>
+<p>© 2026 Abdul Wahab | Pakistan 🇵🇰<
+
+  </div>
+
+<button onclick="copyAllText()">Copy All Text</button>
+
+  <script>
+    function copyAllText() {
+      const text = document.getElementById("content").innerText;
+
+      navigator.clipboard.writeText(text)
+        .then(() => {
+          alert("All text copied!");
+        })
+        .catch(() => {
+          alert("Copy failed");
+        });
+    }
+  </script>
+
+</body>
+</html>
